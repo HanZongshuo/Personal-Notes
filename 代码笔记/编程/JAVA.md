@@ -127,6 +127,12 @@ public class Lawer extends AbstractEmployee {
 }
 ```
 
+
+# Class 9
+
+
+
+
 ## enum
 适用于固定，有限，不可变的常量实例集合（如状态，星期，性别），防止被集成，底层被编译器自动修饰为final，构造方法强制为private。
 

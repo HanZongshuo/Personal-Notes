@@ -1,14 +1,14 @@
 {
   "main": {
-    "id": "fe1f49e3b37bd527",
+    "id": "7f858c0ed1944398",
     "type": "split",
     "children": [
       {
-        "id": "5f3b0bb4b06f8746",
+        "id": "b7f9bd0dfb3e5835",
         "type": "tabs",
         "children": [
           {
-            "id": "825697f1dded973b",
+            "id": "742b36c901147a07",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -27,15 +27,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "600f2fa15e23caf3",
+    "id": "b45bf460a49e85f4",
     "type": "split",
     "children": [
       {
-        "id": "dc3a933902d57bb7",
+        "id": "850df3ee9caa735b",
         "type": "tabs",
         "children": [
           {
-            "id": "92e05211a80cf7f0",
+            "id": "d68f79e00d325a1b",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -50,7 +50,7 @@
             }
           },
           {
-            "id": "1f2d29bc4e9eb53f",
+            "id": "8fafc5758dcb18a2",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -67,11 +67,14 @@
             }
           },
           {
-            "id": "6a0f6c1fece913f9",
+            "id": "f5b08960ff0f9232",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "书签"
             }
@@ -80,24 +83,23 @@
       }
     ],
     "direction": "horizontal",
-    "width": 275.504695892334,
-    "collapsed": true
+    "width": 300
   },
   "right": {
-    "id": "86bdad387a08d1bd",
+    "id": "13ccb793162bd381",
     "type": "split",
     "children": [
       {
-        "id": "ee8c3017237729c0",
+        "id": "68cd65c39ce1d8f1",
         "type": "tabs",
         "children": [
           {
-            "id": "d3d7f286c3f3a3cd",
+            "id": "64d249a95ad6e13e",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "代码笔记/深度学习/深度学习.md",
+                "file": "欢迎.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -107,25 +109,25 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "深度学习 的反向链接列表"
+              "title": "反向链接"
             }
           },
           {
-            "id": "38bd80693e2781ed",
+            "id": "a88fea7c3fc85137",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "代码笔记/数据库/Homework 5.md",
+                "file": "欢迎.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Homework 5 的出链列表"
+              "title": "出链"
             }
           },
           {
-            "id": "1cfdbf2ea3bed4f4",
+            "id": "f15840454d7e02f7",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -140,22 +142,7 @@
             }
           },
           {
-            "id": "f8e494894b80b2ce",
-            "type": "leaf",
-            "state": {
-              "type": "outline",
-              "state": {
-                "file": "代码笔记/数据库/Homework 5.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "Homework 5 的大纲"
-            }
-          },
-          {
-            "id": "de1239f20b97069c",
+            "id": "af22fca8852053eb",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -169,83 +156,44 @@
             }
           },
           {
-            "id": "70d091b568ee9c14",
+            "id": "f9864a02d37fb696",
             "type": "leaf",
             "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
+              "type": "outline",
+              "state": {
+                "file": "欢迎.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
             }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 200,
+    "width": 300,
     "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
-      "fix-math:Current file": false,
       "obsidian-git:Open Git source control": false,
-      "bases:新建数据库": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
-      "command-palette:打开命令面板": false
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
     }
   },
-  "active": "825697f1dded973b",
+  "active": "742b36c901147a07",
   "lastOpenFiles": [
-    "代码笔记/数学.md",
-    "代码笔记/编程/数据结构与算法.md",
-    "代码笔记/编程/JAVA.md",
-    "代码笔记/OS/Operating System.md",
-    "未命名.base",
-    "账号/Google.md",
-    "代码笔记/求一个数字的二进制表示有多少个1.md",
-    "代码笔记/编程/算法基础.md",
-    "代码笔记/深度学习/CS224n.md",
     "未命名.canvas",
-    "代码笔记/深度学习/代码.md",
-    "代码笔记/编程/attachments/Pasted image 20260925130157.png",
-    "代码笔记/编程/attachments",
-    "代码笔记/深度学习/名词解释.md",
-    "代码笔记/深度学习/attachments/Pasted image 20260918174808.png",
-    "代码笔记/深度学习/深度学习.md",
-    "代码笔记/编程/代码随想录.md",
-    "代码笔记/深度学习/attachments/Pasted image 20260805104701.png",
-    "代码笔记/深度学习/attachments/Pasted image 20260805104658.png",
-    "代码笔记/深度学习/attachments/Pasted image 20260805104404.png",
-    "代码笔记/深度学习/attachments/Pasted image 20260805104353.png",
-    "代码笔记/深度学习/attachments/Pasted image 20260727164010.png",
-    "代码笔记/深度学习/attachments/Pasted image 20260726125031.png",
-    "实验室/未命名.md",
-    "代码笔记/深度学习/Essay notes.md",
-    "代码笔记/深度学习/attachments/Pasted image 20260722174649.png",
-    "实验室",
-    "英语/积累.md",
-    "英语/家教.md",
-    "未命名 1.base",
-    "代码笔记/深度学习/attachments/question_1.5.png",
-    "英语/attachments",
-    "2026-05-08.md",
-    "未命名 2.base",
-    "代码笔记/OS/attachments/Exercises.pdf",
-    "zotero",
-    "代码笔记/OS/Exercise.md",
-    "代码笔记/编程/C语言基础.md",
-    "代码笔记/OS/attachments",
-    "代码笔记/OS",
-    "代码笔记/编程/Python 笔记.md",
-    "代码笔记/编程/Scala.md",
-    "代码笔记/编程/前端编程.md",
-    "代码笔记/最长连续不重复子串.md",
-    "代码笔记/a composite type.md",
-    "代码笔记/a simple type.md"
+    "未命名.base",
+    "欢迎.md",
+    "创建链接.md"
   ]
 }
