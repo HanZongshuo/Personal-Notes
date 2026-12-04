@@ -12,6 +12,29 @@ list.add(10);
 ```
 
 # 2. 集成与多态
+
+在同一个类中创建多个具有相同名称的方法，但是每个方法有不同的参数列表，可以实现不同的功能就是方法重载。
+```
+public class Calculator {
+
+    public int add(int a, int b) {
+        return a + b;
+    }
+
+    public int add(int a, int b, int c) {
+        return a + b + c;
+    }
+
+    public double add(double a, double b) {
+        return a + b;
+    }
+}
+```
+
+比如上面三个都叫add，但是参数不同。
+
+方法重写： 当子类中存在一个与父类具有相同
+
 #### 所有员工的通用属性与行为（父类提取：`Employee`）
 
 - **每周工作时长**：固定 40 小时（`hours = 40`）。
