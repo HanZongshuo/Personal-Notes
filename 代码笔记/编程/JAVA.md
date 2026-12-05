@@ -56,124 +56,74 @@ class Box<T extends Number> {
 ```
 这就要求必须是number或者number的子类
 
-
-#### 所有员工的通用属性与行为（父类提取：`Employee`）
-
-- **每周工作时长**：固定 40 小时（`hours = 40`）。
-    
-- **年假天数**：默认 10 天（`vacationDays = 10`）。
-    
-- **年终奖金**：根据年薪的一定比例发放（`getBonus(double percentage)`）。
-    
-- **休假申请表格颜色**：不同职位颜色不同（需根据职位重写 `getVacationFormColor()`）。
-    
-
-#### 2. 各职位的特有属性与行为（子类扩展与特化）
-
-- **基础员工（Basic Employee）**：
-    
-    - 无特殊技能，继承基类的默认规则。
-        
-- **秘书（Secretary）**：
-    
-    - 特有技能：能够记录听写（`takeDictation(String text)`）。
-        
-- **法务秘书（Legal Secretary）**：
-    
-    - **继承自秘书**（具备普通秘书的一切能力）。
-        
-    - 特有技能：撰写法律摘要（`fileLegalBriefs()`）。
-        
-    - 薪资特化：比普通秘书**多拿 10% 的薪水**（重写薪资计算）。
-        
-- **市场营销专员（Marketer）**：
-    
-    - 特有技能：投放广告/营销宣传（`advertise()`）。
-        
-- **律师（Lawyer）**：
-    
-    - 特有技能：提起诉讼（`sue()`）。
-        
-    - 年假特化：**多 5 天年假**，总共 15 天（重写年假天数）。
+通配符？和范型类参数T在打印的时候作用一致，他们不知道具体的类型，区别在T可以推断出来，而？不能推断。
 
 ```
-public abstract class AbstractEmployee {
-    private String name; //父类这个变量是私有的，子类需要通过super来赋值
-
-    public AbstractEmployee(String name) { this.name = name; } //这里是父类给出的构造方法
-
-    // 1. 共有通用行为（所有子类完全复用，无需重写）
-    public int getHours() { return 40; }
-    public int getVacationDays() { return 10; }
-
-    // 2. 依赖抽象方法的高层通用逻辑（模板方法机制）
-    public double bonus(double rate) { return getSalary() * rate; }
-    public String toString() { return name + " (" + position() + ")"; }
-
-    // 3. 必须由子类特化实现的纯抽象契约，构造时三个必须全部满足否则报错
-    public abstract String position();
-    public abstract double getSalary();
-    public abstract String getVacationForm();
+class Building {
+    public void paint() {
+        System.out.println("Painting building");
+    }
 }
-```
 
-通用员工类
-```
-public class Employee extends AbstractEmployee {
-	public Employee(String name) { 
-	super(name);
-	}
-	
-	@Override
-	public String position() {
-		return "employee"; 
-	}
-	@Override
-	public double getSalary() { 
-		return 38000; 
-	}
-	@Override
-	public String getVacationForm() { 
-	return "blue"; 
-	}
+class House extends Building {
+    @Override
+    public void paint() {
+        System.out.println("Painting house");
+    }
 }
-```
 
-律师类代码
-```
-public class Lawer extends AbstractEmployee {
-    public Lawer(String name) {
-        super(name);
-    }
-
+class Flat extends Building {
     @Override
-    public double getSalary() {
-        return 61000.0;
-    }
-
-    @Override
-    public String position() {
-        return "lawer";
-    }
-
-    @Override
-    public String getVacationForm() {
-        return "orange";
-    }
-
-    @Override
-    public int getVacationDays() {
-        return 15;
-    }
-
-    public void sue() { //其余的子类不具备这个能力 
-        System.out.println("I see you in court!");
+    public void paint() {
+        System.out.println("Painting flat");
     }
 }
 ```
 
+```
+import java.util.ArrayList;
+import java.util.List;
 
-# Class 9
+public class Test {
+
+    // 方法一：使用通配符 ?
+    public static void method1(List<? extends Building> list) {
+
+        Building first = list.get(0);
+
+        first.paint();
+
+        // list.add(first);       // 编译错误，由于不知道是什么类型
+        // list.add(new House()); // 编译错误，不确定list具体是什么类型，假如list存储的是flat那么列表就会不符合条件。 在这里building，house，flat都不可以。
+    }
+
+    // 方法二：使用类型参数 T
+    public static <T extends Building> void method2(List<T> list) {
+
+        T first = list.get(0);
+
+        first.paint();
+
+        list.add(first);         // 正确
+        // list.add(new House()); // 编译错误
+    }
+
+    public static void main(String[] args) {
+
+        List<House> houses = new ArrayList<>();
+        houses.add(new House());
+
+        method1(houses); // 输出Painting house
+        System.out.println(houses.size()); // 1
+
+        method2(houses);
+        System.out.println(houses.size()); // 2
+    }
+}
+```
+
+泛型擦除：
+在Java具体编译过程中，会把T替换为Obejct，作用是可以让不同泛型的参数共用一个运行时的类，泛型负责在编译的时候保证类型的安全。
 
 
 
