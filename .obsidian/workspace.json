@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "b7f9bd0dfb3e5835",
+        "id": "052cac527f2acd89",
         "type": "tabs",
         "children": [
           {
-            "id": "742b36c901147a07",
+            "id": "e15eb7fd6bda1ea4",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -189,7 +189,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 250.16015625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -205,10 +205,12 @@
       "bases:新建数据库": false
     }
   },
-  "active": "742b36c901147a07",
+  "active": "e15eb7fd6bda1ea4",
   "lastOpenFiles": [
-    "file:/Users/hanzongshuo/Zotero/storage/VVUD5H8C/Yan 等 - TRUST-VL An Explainable News Assistant for General Multimodal Misinformation Detection.pdf",
+    "代码笔记/编程/attachments/Pasted image 20260925130157.png",
+    "attachments/Pasted image 20261207202658.png",
     "实验室/TRUST-VL.md",
+    "file:/Users/hanzongshuo/Zotero/storage/VVUD5H8C/Yan 等 - TRUST-VL An Explainable News Assistant for General Multimodal Misinformation Detection.pdf",
     "实验室/未命名.md",
     "代码笔记/编程/JAVA.md",
     "代码笔记/数学.md",
