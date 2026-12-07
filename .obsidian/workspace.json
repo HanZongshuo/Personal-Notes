@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "13ccb793162bd381",
@@ -189,7 +190,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 250.16015625
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -205,8 +207,11 @@
       "bases:新建数据库": false
     }
   },
-  "active": "fae38f014bb92fdd",
+  "active": "e15eb7fd6bda1ea4",
   "lastOpenFiles": [
+    "实验室/attachments/Pasted image 20261207221023.png",
+    "实验室/attachments/Pasted image 20261207220957.png",
+    "实验室/attachments",
     "代码笔记/编程/attachments/Pasted image 20260925130157.png",
     "attachments/Pasted image 20261207202658.png",
     "实验室/TRUST-VL.md",
