@@ -125,8 +125,19 @@ public class Test {
 泛型擦除：
 在Java具体编译过程中，会把T替换为Obejct，作用是可以让不同泛型的参数共用一个运行时的类，泛型负责在编译的时候保证类型的安全。
 
+**泛型方法和普通方法进行重载时，必须保证类型擦除后的方法签名仍然不同。**
 
+```
+//错误的方法：  类型擦除后方法签名一致
+public static <T extends Number> void fun(T i) {}
+public static void fun(Number i) {}
 
+//正确的方法：
+public static <T extends Number> void fun(T i) {}
+public static void fun(String i) {}
+```
+
+不允许直接创建泛型数组，因为类型擦除会将T转化为Object，，导致无法确定数组的具体类型。
 
 ## enum
 适用于固定，有限，不可变的常量实例集合（如状态，星期，性别），防止被集成，底层被编译器自动修饰为final，构造方法强制为private。
