@@ -196,6 +196,8 @@ public interface Shape {
 ```
 只要一个类声明自己实现了Shape接口，就必须承诺实现area() 和 perimeter()这两个方法。
 
+# 算法部分
+
 5 种树的类型
 Binary tree： 每个节点最多有两个子节点
 N-ary tree：每个节点最多N个子节点

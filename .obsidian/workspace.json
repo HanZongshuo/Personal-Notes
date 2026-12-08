@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "实验室/TRUST-VL.md",
+                "file": "代码笔记/编程/JAVA.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "TRUST-VL"
+              "title": "JAVA"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "13ccb793162bd381",
@@ -209,12 +208,12 @@
   },
   "active": "e15eb7fd6bda1ea4",
   "lastOpenFiles": [
+    "实验室/TRUST-VL.md",
     "实验室/attachments/Pasted image 20261207221023.png",
     "实验室/attachments/Pasted image 20261207220957.png",
     "实验室/attachments",
     "代码笔记/编程/attachments/Pasted image 20260925130157.png",
     "attachments/Pasted image 20261207202658.png",
-    "实验室/TRUST-VL.md",
     "file:/Users/hanzongshuo/Zotero/storage/VVUD5H8C/Yan 等 - TRUST-VL An Explainable News Assistant for General Multimodal Misinformation Detection.pdf",
     "实验室/未命名.md",
     "代码笔记/编程/JAVA.md",
