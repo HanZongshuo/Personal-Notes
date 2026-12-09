@@ -4,11 +4,53 @@
 int[] arr = new int[5];
 int[] arr2 = {1, 2, 3, 4, 5};
 ```
+![[Pasted image 20261208231948.png]]
 
-动态数组
+动态数组：长度可以自动扩容，自动移动元素
+
+不使用泛型的数组ArrayList不用指定类型，可以放任何东西，而且取出需要转化
 ```
-ArrayList<Integer> list = new ArrayList<>();
-list.add(10);
+ArrayList students = new ArrayList();
+
+students.add(new Student("John Smith"));
+students.add(new Student("Helen Miller"));
+students.remove(0);
+
+students.add("Hello"); // 可以编译，但不安全
+students.add(123);     // 可以编译，但不安全
+
+Student student = (Student) students.get(0);
+```
+
+使用泛型的动态数组
+```
+ArrayList<Student> students = new ArrayList<>();
+```
+## 2. List
+对于列表而言，add所添加的需要是一个泛型及其子类，不接受父类类型。 remove可以接受任意的引用对象，包括父类，子类等，甚至不相关的类。remove的原理是通过equals（）判断是否存在匹配的元素
+
+```
+static class Car {}  
+  
+static class Ferrari extends Car {}  
+  
+public static void main(String[] args) {  
+  
+    List<Ferrari> cars = new ArrayList<>();  
+  
+    Car f40 = new Ferrari();  
+  
+    cars.add(new Ferrari()); // 正确  
+    //cars.add(f40);        // 编译错误    
+    cars.add((Ferrari) f40); // 正确，向下转型  
+  
+    System.out.println(cars.size());  
+  
+    System.out.println(cars.remove(f40));  //true
+    System.out.println(cars.remove("Hello"));  //false
+  
+    System.out.println(cars.size());  
+}
 ```
 
 # 2. 集成与多态
