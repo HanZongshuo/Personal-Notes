@@ -75,6 +75,30 @@ public static void main(String[] args) {
 ## 3. Set
 也是属于一个接口，使用上是根据equals来判断是否有重复元素。 实现方式上有HashSet等多种实现。
 
+## Java21 新增的三个接口
+分别是`SequencedCollection<E>`， 具有明确遍历顺序的集合；`SequencedSet<E>`，具有明确遍历顺序且不重复的集合； `SequencedMap<K,V>` 有明确遍历顺序键值对的集合。
+![[Pasted image 20261209224108.png]]
+![[Pasted image 20261209224118.png]]
+Sequenced Map的具体例子：
+```
+LinkedHashMap<Integer, String> map = new LinkedHashMap<>();
+
+map.put(1, "One"); map.put(2, "Two"); map.put(3, "Three");
+map.firstEntry(); map.lastEntry(); //1=One 3=Three
+
+System.out.println(map); // {1=One, 2=Two, 3=Three}
+Map.Entry<Integer, String> first = map.pollFirstEntry(); //1=One
+Map.Entry<Integer, String> last = map.pollLastEntry(); // 3=Three
+
+System.out.println(map); // {2=Two}
+
+map.putFirst(1, "One"); // {1=One, 2=Two}
+map.putLast(3, "Three"); // {1=One, 2=Two, 3=Three}
+System.out.println(map); // {1=One, 2=Two, 3=Three}
+System.out.println(map.reversed()); // {3=Three, 2=Two, 1=One}
+```
+
+TreeSet是有顺序的，但是不允许用户在指定位置添加，它的加入顺序只与插入顺序有关。
 # 2. 集成与多态
 **Java的多态通过重载和重写两个办法实现。**
 
