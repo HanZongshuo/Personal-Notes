@@ -72,6 +72,9 @@ public static void main(String[] args) {
 }
 ```
 
+## 3. Set
+也是属于一个接口，使用上是根据equals来判断是否有重复元素。 实现方式上有HashSet等多种实现。
+
 # 2. 集成与多态
 **Java的多态通过重载和重写两个办法实现。**
 
