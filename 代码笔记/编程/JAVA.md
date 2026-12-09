@@ -22,10 +22,29 @@ students.add(123);     // 可以编译，但不安全
 Student student = (Student) students.get(0);
 ```
 
-使用泛型的动态数组
+使用泛型的动态数组，取出不需要转化，只能存放这个类
 ```
 ArrayList<Student> students = new ArrayList<>();
 ```
+
+动态数组与固定的列表相互转化：
+
+```
+String[] strings = { "John", "Helen" };
+ArrayList<String> list = new ArrayList<String>();
+for (String string : strings) {list.add(string);}
+```
+
+```
+ArrayList<String> list = new ArrayList<String>();
+# 动态列表转化为Object的普通数组， 通过无参数的方式
+Object[] array = list.toArray();
+
+#动态列表转化为指定类型的普通数组 通过传入指定类型的数组
+String[] array2 = list.toArray(new String[list.size()]);
+```
+
+
 ## 2. List
 对于列表而言，add所添加的需要是一个泛型及其子类，不接受父类类型。 remove可以接受任意的引用对象，包括父类，子类等，甚至不相关的类。remove的原理是通过equals（）判断是否存在匹配的元素
 
