@@ -227,8 +227,36 @@ public static void fun(String i) {}
 
 不允许直接创建泛型数组，因为类型擦除会将T转化为Object，，导致无法确定数组的具体类型。
 
+序列化：
+Java中大多数对象可以序列化，转化成字节流并写入文件，对象可以从字节流中重建，字节流可以从文件中读取。
+```
+public class Person implements Serializable {
+private static final long serialVersionUID = 123456789L;
+static String country = "CHINA"; // not serialized
+private int age;
+private String name;
+transient double height; // not serialized
+// getters and setters
+}
+```
 
-
+父类实现了序列化，那么子类自动具备可序列化的能力。
+```
+class Address {
+	String addressLine, city, state;
+	public Address(String addressLine, String city, String state {
+	 this.addressLine=addressLine;
+	 this.city=city; 
+	 this.state=state;
+	 }
+}class Student implements Serializable {
+	int id; String name; Address address;
+	public Student(int id, String name) {
+	this.id = id; this.name = name;
+	}
+}
+//由于Address没有实现序列化，因此Student类不能实现序列化
+```
 ## enum
 适用于固定，有限，不可变的常量实例集合（如状态，星期，性别），防止被集成，底层被编译器自动修饰为final，构造方法强制为private。
 
