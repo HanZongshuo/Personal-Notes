@@ -314,6 +314,42 @@ public interface Shape {
 ```
 只要一个类声明自己实现了Shape接口，就必须承诺实现area() 和 perimeter()这两个方法。
 
+## Reflection
+缺点：会带来更高的性能开销；引起一些安全隐患，可能暴露内部类
+
+在加载这个类，或者第一次引用静态成员的时候加载java的类。比如
+```
+public class Person {
+
+    public static int count = 10;
+
+    static {
+        System.out.println("Class initialized");
+    }
+
+    public Person() {
+        System.out.println("Constructor called");
+    }
+
+    public static void hello() {
+        System.out.println("Hello");
+    }
+}
+
+Person p = new Person();   //加载这个类
+System.out.println(Person.count); //访问静态变量
+
+```
+与其他的语言相比，java不需要一开始就加载所有的类，可以根据程序需要加载对应的类，是的反射成为可能。
+
+- `getTypeParameters()`：获取类声明的泛型参数，返回 `TypeVariable<?>[]` 数组。
+    
+- `getModifiers()`：获取类的修饰符，返回 `int` 类型的数值。
+    
+- `Modifier.toString(int)`：将修饰符的整数表示转换为可读的字符串。
+    
+- `getCanonicalName()`：获取类或类型的规范名称，返回 `String`。
+
 # 算法部分
 
 5 种树的类型
