@@ -315,7 +315,20 @@ public interface Shape {
 只要一个类声明自己实现了Shape接口，就必须承诺实现area() 和 perimeter()这两个方法。
 
 ## Reflection
-缺点：会带来更高的性能开销；引起一些安全隐患，可能暴露内部类
+缺点：会带来更高的性能开销；引起一些安全隐患，可能暴露内部类。
+获取反射信息的入口来自于java.lang.reflect.Method
+
+**Which expression obtains a Class object without creating an instance of Person?**
+错误答案： Person.getClass() `getClass()` 是一个实例方法，而不是静态方法，因此必须通过对象调用。正确做法是`Class<?> c  = Person.class`。
+
+通过完整类名字符串获取class对象的方式是：Class.forName(),通过类型是Person.class, 通过实例是obj.getClass().
+
+注释可以被保留下来的办法（`@Overide`）,需要在定义annotation的时候使用```
+`@Retention(RetentionPolicy.RUNTIME) 定义在RUNTIME才行。`
+
+What is the purpose of field.setAccessible(true)? ：作用是取消Java反射中的权限检查，允许访问私有属性。
+
+
 
 在加载这个类，或者第一次引用静态成员的时候加载java的类。比如
 ```
@@ -349,6 +362,10 @@ System.out.println(Person.count); //访问静态变量
 - `Modifier.toString(int)`：将修饰符的整数表示转换为可读的字符串。
     
 - `getCanonicalName()`：获取类或类型的规范名称，返回 `String`。
+
+反射获得方法的API：
+![[Pasted image 20261213214220.png]]
+![[Pasted image 20261213214231.png]]
 
 # 算法部分
 
