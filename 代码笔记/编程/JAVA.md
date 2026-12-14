@@ -373,6 +373,37 @@ System.out.println(Person.count); //访问静态变量
 ![[Pasted image 20261213214220.png]]
 ![[Pasted image 20261213214231.png]]
 
+## 函数式编程
+限制副作用：（修改全局变量或者静态变量，修改传入数组，向控制台打印东西等），限制副作用使得函数的行为更好预测。
+一等函数：把函数视作一个对象，使函数可以像普通数组一样被赋值或者作为参数传递 。
+lamda表达式的形式：``(x) -> x * x``
+
+```
+@FunctionalInterface
+public interface IntBinaryOperator {
+	int applyAsInt(int left, int right)
+}
+
+private Matrix getMat(Matrix rhs, IntBinaryOperator operator) {
+	int[][] res = new int[cells.length][cells[0].length];
+	for (int r = 0; r < cells.length; r++) {
+		for (int c = 0; c < cells[0].length; c++) {
+		int temp1 = cells[r][c];
+		int temp2 = rhs.cells[r][c];
+		res[r][c] = operator.applyAsInt(temp1, temp2);
+		}
+	}
+	return new Matrix(res);
+}
+
+public Matrix add(Matrix rhs) {
+	return getMat(rhs, (x, y) -> x + y);
+}
+public Matrix subtract(Matrix rhs) {
+	return getMat(rhs, (x, y) -> x - y);
+}
+```
+
 # 算法部分
 
 5 种树的类型
