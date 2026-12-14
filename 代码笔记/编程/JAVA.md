@@ -328,6 +328,12 @@ public interface Shape {
 
 What is the purpose of field.setAccessible(true)? ：作用是取消Java反射中的权限检查，允许访问私有属性。
 
+对于同一个方法：E get(int index);
+`getParameterTypes()` 方法返回的类型是 `Class<?>[]`。 因为参数有多种类型，因此返回列表
+`getReturnType()` 范型在编译过程中被泛化成为`Object.class`
+`getGenericReturnType()` 获得泛化的类型，也就是E。
+
+
 
 
 在加载这个类，或者第一次引用静态成员的时候加载java的类。比如
