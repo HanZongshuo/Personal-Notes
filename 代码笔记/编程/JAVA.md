@@ -416,6 +416,12 @@ for (int i = 1; i < 10; i++) {
 ```
 即使closure方法已经结束，返回的函数仍然会记得n的值为3.
 
+stream只会被调用一次，然后就会消失
+```
+Stream<Integer> stream = Stream.of(1,2,3,4,5);
+int n = stream.reduce(0, (a,b)->a+b);
+Stream<Integer> stream2 = stream.map( (i)-> i+1 ); //error。因为流用过一次就不存在了
+```
 # 算法部分
 
 5 种树的类型
