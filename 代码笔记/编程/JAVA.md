@@ -404,6 +404,18 @@ public Matrix subtract(Matrix rhs) {
 }
 ```
 
+closure： 一个函数不仅包含自身的代码，还能够捕获其定义环境中的外部变量。
+```
+static Function<Integer, Integer> closure(int n) {
+    return (x) -> x + n;
+}
+Function<Integer, Integer> f = closure(3);
+for (int i = 1; i < 10; i++) {
+    System.out.print(f.apply(i) + " "); //4，5，6，7...12
+}
+```
+即使closure方法已经结束，返回的函数仍然会记得n的值为3.
+
 # 算法部分
 
 5 种树的类型
