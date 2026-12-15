@@ -491,18 +491,22 @@ System.out.println("All threads have finished");
 但是当多个线程尝试对同一个变量进行修改的时候就有可能出现后面的修改覆盖前面的修改，因此需要采用synchronized关键字，让同一时刻只有一个线程执行两个同步方法中的一个。
 也就是说每一次要采取原子操作的形式，
 
+生产者代码：
 ```
 while ( true ) {
 	Picture currentPicture = takePhoto();
-	synchronized(someObject) {
+	synchronized(someObject) { //获取someObject的锁
 		while ( picture != null ) {
-			try {someObject.wait();
+			try {someObject.wait(); //当picture不为空的时候解开锁
 		}catch (InterruptedException e) { throw new RuntimeException(“...", e); }
 		}
 		picture = currentPicture;someObject.notify();
-		}
+	}
 }
 ```
+线程被唤醒，不代表已经获得了需要的条件，因为它所等待的条件可能发生了改变，也有可能是虚假唤醒。
+
+
 
 
 
