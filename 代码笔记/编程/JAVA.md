@@ -463,6 +463,49 @@ Thread thread = new Thread(runnable);
 thread.start();
 ```
 
+线程等待：
+有时候需要一个线程等待另一个线程执行完毕在继续自己的任务，这时候可以使用join方法。
+```
+Thread t = new Thread(() -> {
+    try {
+        Thread.sleep(5000);
+    } catch (InterruptedException e) {
+        // 异常处理
+    }
+    System.out.println("New thread has finished its work");
+});
+
+t.start();   //t线程开始
+
+System.out.println("This is the main thread");
+
+try {
+    t.join();  //当前运行的线程暂停，直到t线程执行完毕
+} catch (InterruptedException e) {
+    // 异常处理
+}
+
+System.out.println("All threads have finished");
+```
+
+但是当多个线程尝试对同一个变量进行修改的时候就有可能出现后面的修改覆盖前面的修改，因此需要采用synchronized关键字，让同一时刻只有一个线程执行两个同步方法中的一个。
+也就是说每一次要采取原子操作的形式，
+
+```
+while ( true ) {
+	Picture currentPicture = takePhoto();
+	synchronized(someObject) {
+		while ( picture != null ) {
+			try {someObject.wait();
+		}catch (InterruptedException e) { throw new RuntimeException(“...", e); }
+		}
+		picture = currentPicture;someObject.notify();
+		}
+}
+```
+
+
+
 # 算法部分
 
 5 种树的类型
