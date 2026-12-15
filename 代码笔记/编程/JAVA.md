@@ -422,6 +422,47 @@ Stream<Integer> stream = Stream.of(1,2,3,4,5);
 int n = stream.reduce(0, (a,b)->a+b);
 Stream<Integer> stream2 = stream.map( (i)-> i+1 ); //error。因为流用过一次就不存在了
 ```
+
+## 线程
+
+在单核系统中，调度器为每个线程分配很短的时间片，通过快速切换让人感觉在同时运行。
+1方法：
+```
+class MyThread extends Thread {
+    @Override
+    public void run() {
+        System.out.println("Thread is running");
+    }
+}
+```
+2方法：实现runnable接口
+```
+class MyRunnable implements Runnable {
+    @Override
+    public void run() {
+        // 线程执行的任务
+    }
+}
+
+Runnable runnable = new Runnable() {。//匿名类
+    @Override
+    public void run() {
+        System.out.println("Running");
+    }
+};
+
+Runnable r = new MyRunnable();
+Thread t = new Thread(r);
+t.start();
+
+Runnable runnable = () -> {。//Lambda表达式
+    System.out.println("Running");
+};
+
+Thread thread = new Thread(runnable);
+thread.start();
+```
+
 # 算法部分
 
 5 种树的类型
