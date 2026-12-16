@@ -508,6 +508,9 @@ while ( true ) {
 
 ![[Pasted image 20261215231421.png]]
 
+## JDBC PreparedStatement
+创建预编译的SQL语句，使用？作为占位符。优点在于可以吧SQL语句与参数分离，防止通过参数进行SQL注入攻击，也可以重复使用同一个SQL语句，只需要修改参数。
+
 
 
 # 算法部分
