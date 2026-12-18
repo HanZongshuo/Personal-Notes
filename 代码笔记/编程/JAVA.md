@@ -511,7 +511,8 @@ while ( true ) {
 ## JDBC PreparedStatement
 创建预编译的SQL语句，使用？作为占位符。优点在于可以吧SQL语句与参数分离，防止通过参数进行SQL注入攻击，也可以重复使用同一个SQL语句，只需要修改参数。
 
-
+JPA Java 持久化api，允许开发人员直接操作java对象，不需要大量编写sql语句。
+ORM是一种技术，JPA是一种规范，**Hibernate 是该规范的一种具体实现**
 
 # 算法部分
 
