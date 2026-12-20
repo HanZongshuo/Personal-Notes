@@ -205,8 +205,15 @@
       "bases:新建数据库": false
     }
   },
-  "active": "fae38f014bb92fdd",
+  "active": "e15eb7fd6bda1ea4",
   "lastOpenFiles": [
+    "99_System/Config/research_interests.yaml",
+    "99_System/Config",
+    "99_System",
+    "20_Research/PaperGraph/graph_data.json",
+    "20_Research/Papers",
+    "20_Research/PaperGraph",
+    "20_Research",
     "实验室/TRUST-VL.md",
     "实验室/OMGuard.md",
     "实验室/论文计划.md",
