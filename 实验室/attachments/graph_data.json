@@ -1,0 +1,22 @@
+{
+  "nodes": [
+    {
+      "id": "url-95b25bdc47ee81e5",
+      "title": "What’s Left Unsaid? Detecting and Correcting Misleading Omissions in Multimodal News Previews",
+      "domain": "多模态事实核查",
+      "source_type": "pdf_url",
+      "source_url": "https://aclanthology.org/2026.acl-long.293.pdf?utm_source=chatgpt.com",
+      "arxiv_id": "",
+      "quality_score": 8.2,
+      "tags": [
+        "论文笔记",
+        "多模态事实核查",
+        "pdf_url"
+      ],
+      "analyzed": true,
+      "updated": "2026-12-21"
+    }
+  ],
+  "edges": [],
+  "last_updated": "2026-12-21"
+}
