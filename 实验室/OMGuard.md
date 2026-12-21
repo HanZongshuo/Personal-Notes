@@ -1,36 +1,36 @@
 ---
 document_id: url-95b25bdc47ee81e5
 source_type: pdf_url
-source_url: https://aclanthology.org/2026.acl-long.293.pdf?utm_source=chatgpt.com
+source_url: https://aclanthology.org/2026.acl-long.293.pdf
 publication_url: https://aclanthology.org/2026.acl-long.293/
 canonical_url: https://aclanthology.org/2026.acl-long.293.pdf
 title: What’s Left Unsaid? Detecting and Correcting Misleading Omissions in Multimodal News Previews
 authors:
-- Fanxiao Li
-- Jiaying Wu
-- Tingchao Fu
-- Dayang Li
-- Herun Wan
-- Wei Zhou
-- Min-Yen Kan
+  - Fanxiao Li
+  - Jiaying Wu
+  - Tingchao Fu
+  - Dayang Li
+  - Herun Wan
+  - Wei Zhou
+  - Min-Yen Kan
 published: 2026-07
 venue: ACL 2026 (Long Papers)
 doi: 10.18653/v1/2026.acl-long.293
 domain: 多模态事实核查
 aliases:
-- OMGuard
-- MM-MISLEADING
-- What’s Left Unsaid?
+  - OMGuard
+  - MM-MISLEADING
+  - What’s Left Unsaid?
 tags:
-- 论文笔记
-- 多模态事实核查
-- 误导性遗漏
-- LoRA
-- pdf_url
+  - 论文笔记
+  - 多模态事实核查
+  - 误导性遗漏
+  - LoRA
+  - pdf_url
 quality_score: 8.2
 related_papers:
-- '[[实验室/TRUST-VL|TRUST-VL]]'
-updated: '2026-12-21'
+  - "[[实验室/TRUST-VL|TRUST-VL]]"
+updated: 2026-12-21
 status: analyzed
 ---
 
@@ -44,33 +44,17 @@ status: analyzed
 
 # 2. 现有方法的不足
 
-
 没有充分研究信息遗漏导致读者对完整信息产生的错误理解，现有方法缺少消除新闻预览与误导性的机制。
 
 发现当前代表性大语言视觉模型（LVLMs）的缺陷：**这些模型往往无法有效比较新闻预览与完整新闻上下文，从而系统性地无法识别由信息遗漏引起的、构成误导性的细微理解偏差。**
 
 
-
 # 3. 论文精读补充（ACL 2026）
 
-## 3.1 核心信息
-
-| 项目 | 内容 |
-| --- | --- |
-| 论文 | What’s Left Unsaid? Detecting and Correcting Misleading Omissions in Multimodal News Previews |
-| 作者 | Fanxiao Li、Jiaying Wu、Tingchao Fu、Dayang Li、Herun Wan、Wei Zhou、Min-Yen Kan |
-| 机构 | 云南大学、新加坡国立大学、西安交通大学 |
-| 会议 | ACL 2026，主会长文，pp. 6480–6502 |
-| 发表 | 2026 年 7 月 |
-| DOI | 10.18653/v1/2026.acl-long.293 |
-| 研究任务 | 多模态新闻预览的误导性遗漏检测与纠正 |
-| 数据与代码 | [MM-MISLEADING / OMGuard](https://github.com/fanxiao15/OMGuard) |
-
-原文：[ACL Anthology 论文页面](https://aclanthology.org/2026.acl-long.293/) · [用户提供的 PDF](https://aclanthology.org/2026.acl-long.293.pdf?utm_source=chatgpt.com)。已阅读 23 页正文及附录，实验页码均采用论文印刷页码。
 
 ## 3.2 摘要与核心要点
 
-**一句话理解** — OMGuard 将新闻预览的误导性定义为读者仅看图文与读完全文后形成的事件理解之间的实质性偏差，使用这种偏差训练多模态模型，并将检测时产生的理由用于零样本标题纠正。
+ OMGuard 将新闻预览的误导性定义为读者仅看图文与读完全文后形成的事件理解之间的实质性偏差，使用这种偏差训练多模态模型，并将检测时产生的理由用于零样本标题纠正。
 
 论文的工作可以分成三个层次：
 
