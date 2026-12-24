@@ -15,7 +15,10 @@
               "state": {
                 "file": "代码笔记/数学.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "数学"
