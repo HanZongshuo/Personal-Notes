@@ -6,6 +6,7 @@
       {
         "id": "052cac527f2acd89",
         "type": "tabs",
+        "dimension": 81.11425873465534,
         "children": [
           {
             "id": "e15eb7fd6bda1ea4",
@@ -22,7 +23,31 @@
               },
               "icon": "lucide-file",
               "title": "数学"
-            }
+            },
+            "group": "894bd4090917525a"
+          }
+        ]
+      },
+      {
+        "id": "ca4ce8aa686debc5",
+        "type": "tabs",
+        "dimension": 18.885741265344667,
+        "children": [
+          {
+            "id": "d4309cb370360121",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "代码笔记/数学.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "数学 的大纲"
+            },
+            "group": "894bd4090917525a"
           }
         ]
       }
@@ -211,6 +236,10 @@
   },
   "active": "e15eb7fd6bda1ea4",
   "lastOpenFiles": [
+    "代码笔记/attachments/Pasted image 20261225194302.png",
+    "代码笔记/attachments/Pasted image 20261225194237.png",
+    "代码笔记/attachments/Pasted image 20261225192429.png",
+    "代码笔记/attachments/Pasted image 20261225192218.png",
     "代码笔记/attachments/Pasted image 20261225172512.png",
     "代码笔记/attachments/Pasted image 20261225172217.png",
     "代码笔记/attachments/Pasted image 20261225165304.png",
@@ -222,12 +251,8 @@
     "实验室/attachments/Pasted image 20261222105505.png",
     "实验室/常用命令.md",
     "代码笔记/数学.md",
-    "实验室/attachments/Pasted image 20261221175446.png",
     "实验室/attachments/graph_data.json",
     "实验室/attachments/OMGuard/index.md",
-    "实验室/attachments/OMGuard/figure09_visual_prototyping.png",
-    "实验室/attachments/OMGuard/figure05_omission_types.png",
-    "实验室/attachments/OMGuard/figure03_oracle_interpretation.png",
     "实验室/attachments/OMGuard",
     "99_System/Config/research_interests.yaml",
     "99_System/Config",
