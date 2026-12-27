@@ -23,8 +23,26 @@
               "icon": "lucide-file",
               "title": "数学"
             }
+          },
+          {
+            "id": "0da5383efff92073",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "政治.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "政治"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -209,8 +227,10 @@
       "bases:新建数据库": false
     }
   },
-  "active": "e15eb7fd6bda1ea4",
+  "active": "0da5383efff92073",
   "lastOpenFiles": [
+    "代码笔记/数学.md",
+    "政治.md",
     "代码笔记/attachments/Pasted image 20261227160621.png",
     "代码笔记/attachments/Pasted image 20261225194302.png",
     "代码笔记/attachments/Pasted image 20261225194237.png",
@@ -221,11 +241,9 @@
     "代码笔记/attachments/Pasted image 20261225165304.png",
     "代码笔记/attachments/Pasted image 20261224230546.png",
     "代码笔记/attachments/Pasted image 20261224230535.png",
-    "代码笔记/attachments/Pasted image 20261224151047.png",
     "代码笔记/attachments",
     "实验室/OMGuard.md",
     "实验室/常用命令.md",
-    "代码笔记/数学.md",
     "实验室/attachments/graph_data.json",
     "实验室/attachments/OMGuard/index.md",
     "实验室/attachments/OMGuard",
