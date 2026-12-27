@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "政治.md",
+                "file": "代码笔记/求一个数字的二进制表示有多少个1.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,11 +38,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "政治"
+              "title": "求一个数字的二进制表示有多少个1"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -227,10 +226,12 @@
       "bases:新建数据库": false
     }
   },
-  "active": "0da5383efff92073",
+  "active": "e15eb7fd6bda1ea4",
   "lastOpenFiles": [
-    "代码笔记/数学.md",
+    "代码笔记/求一个数字的二进制表示有多少个1.md",
     "政治.md",
+    "自然辩证法.md",
+    "代码笔记/数学.md",
     "代码笔记/attachments/Pasted image 20261227160621.png",
     "代码笔记/attachments/Pasted image 20261225194302.png",
     "代码笔记/attachments/Pasted image 20261225194237.png",
